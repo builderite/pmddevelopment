@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="How PMD Development runs a hotel Property Improvement Plan in an operating property — phasing, brand inspections, FF&E, punch and handover. Full GC, Marriott approved. 92% Residence Inn remodel inspection. Call (480) 980-3568." />
+<link rel="icon" href="data:," />
+<title>Hotel PIP Execution Guide | PMD Development</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --ink:#0d1114;--ink-2:#141a1f;--ink-3:#1d252d;
+    --paper:#f4f3ef;--paper-2:#e9e7e0;--card:#ffffff;
+    --text:#16191c;--text-soft:#4c545c;
+    --on-dark:#f2f0ea;--on-dark-soft:#b9bfc4;
+    --brass:#c19a5b;--brass-deep:#97743a;
+    --line:rgba(22,25,28,.14);--line-dark:rgba(242,240,234,.16);
+    --radius:14px;
+    --font-body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --font-cond:"Barlow Condensed","Arial Narrow",sans-serif;
+    --font-serif:"Cormorant Garamond",Georgia,serif;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{--paper:#10151a;--paper-2:#171e25;--card:#171e25;--text:#eceae3;--text-soft:#a7afb6;--line:rgba(236,234,227,.16);--brass:#cfa96a;--brass-deep:#c19a5b;}
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--font-body);background:var(--paper);color:var(--text);font-size:17px;line-height:1.65}
+  a{color:inherit}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,44px)}
+  .narrow{max-width:860px}
+  h1,h2,h3{font-family:var(--font-cond);text-transform:uppercase;line-height:1.02;letter-spacing:.01em;margin:0;font-weight:700}
+  .serif-accent{font-family:var(--font-serif);font-style:italic;text-transform:none;letter-spacing:0;font-weight:500;color:var(--brass-deep)}
+  @media (prefers-color-scheme: dark){.serif-accent{color:var(--brass)}}
+  header.site{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(13,17,20,.94);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line-dark)}
+  header.site .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px clamp(18px,4vw,44px);max-width:1360px;margin:0 auto}
+  .wordmark{color:#fff;text-decoration:none;line-height:1}
+  .wordmark .wm-name{font-family:var(--font-cond);font-weight:700;font-size:1.65rem;letter-spacing:.06em;display:block}
+  .wordmark .wm-name b{color:var(--brass);font-weight:700}
+  .wordmark .wm-sub{font-size:.66rem;letter-spacing:.32em;text-transform:uppercase;color:var(--on-dark-soft);display:block;margin-top:3px}
+  nav.main{display:flex;align-items:center;gap:6px}
+  nav.main a{color:var(--on-dark);text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 12px;border-radius:8px;min-height:2.75rem;display:inline-flex;align-items:center}
+  nav.main a:hover{color:var(--brass)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--font-body);font-weight:700;font-size:1rem;text-decoration:none;border:0;cursor:pointer;border-radius:10px;padding:13px 24px;min-height:3.25rem}
+  .btn-brass{background:var(--brass);color:#14100a}
+  .btn-brass:hover{background:#d3af74}
+  .btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+  .btn-sm{padding:10px 18px;min-height:2.75rem;font-size:.95rem}
+  #menuBtn{display:none;background:transparent;border:1.5px solid rgba(255,255,255,.5);color:#fff;border-radius:10px;padding:10px 14px;font-weight:700;cursor:pointer;font-family:var(--font-body);min-height:2.75rem}
+  @media (max-width:860px){
+    nav.main{display:none;position:absolute;top:100%;left:12px;right:12px;background:var(--ink-2);border:1px solid var(--line-dark);border-radius:14px;flex-direction:column;align-items:stretch;padding:10px;gap:2px;box-shadow:0 24px 50px rgba(0,0,0,.45)}
+    nav.main.open{display:flex}
+    nav.main a{padding:12px 14px}
+    #menuBtn{display:inline-flex;align-items:center}
+  }
+  .page-hero{background:var(--ink);color:var(--on-dark);padding:clamp(130px,17vh,170px) 0 clamp(48px,7vw,76px)}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;font-size:.8rem;color:#e8e2d4;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 16px;background:rgba(10,13,16,.35)}
+  .eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--brass)}
+  .page-hero h1{font-size:clamp(2.7rem,7vw,5.2rem);margin-top:24px;color:#fff;max-width:16ch}
+  .page-hero h1 .thin{color:var(--brass)}
+  .page-hero .lede{max-width:62ch;font-size:clamp(1.05rem,2vw,1.25rem);color:#e6e3da;margin:20px 0 0}
+  .page-hero .lede strong{color:#fff}
+  section{padding:clamp(52px,7vw,88px) 0}
+  .rule{width:64px;height:4px;background:var(--brass);border-radius:2px;margin-bottom:22px}
+  .prose h2{font-size:clamp(1.9rem,4.2vw,2.8rem);margin:52px 0 14px}
+  .prose h2:first-child{margin-top:0}
+  .prose h3{font-size:1.45rem;margin:30px 0 8px}
+  .prose p{color:var(--text-soft);font-size:1.08rem;margin:0 0 16px}
+  .prose p strong,.prose li strong{color:var(--text)}
+  .prose ul{margin:0 0 20px;padding:0;list-style:none;display:grid;gap:10px}
+  .prose ul li{display:flex;gap:12px;align-items:flex-start;color:var(--text-soft);font-size:1.05rem}
+  .prose ul li::before{content:"";flex:0 0 auto;width:9px;height:9px;background:var(--brass);margin-top:10px;transform:rotate(45deg)}
+  .prose ol{margin:0 0 20px;padding-left:22px;color:var(--text-soft);font-size:1.05rem;display:grid;gap:8px}
+  .callout{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brass);border-radius:var(--radius);padding:26px 28px;margin:34px 0}
+  .callout .big{font-family:var(--font-cond);font-weight:700;font-size:2.4rem;line-height:1;color:var(--brass-deep);text-transform:uppercase}
+  @media (prefers-color-scheme: dark){.callout .big{color:var(--brass)}}
+  .callout p{margin:10px 0 0}
+  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card);margin:30px 0}
+  .step{padding:26px 20px 28px;border-left:1px solid var(--line)}
+  .step:first-child{border-left:0}
+  .step .n{font-family:var(--font-cond);font-weight:700;font-size:2.5rem;color:var(--brass-deep);line-height:1}
+  @media (prefers-color-scheme: dark){.step .n{color:var(--brass)}}
+  .step h3{font-size:1.3rem;margin:12px 0 8px}
+  .step p{margin:0;color:var(--text-soft);font-size:.98rem}
+  @media (max-width:980px){.steps{grid-template-columns:1fr 1fr}.step{border-top:1px solid var(--line)}.step:nth-child(-n+2){border-top:0}.step:nth-child(odd){border-left:0}}
+  @media (max-width:560px){.steps{grid-template-columns:1fr}.step{border-left:0;border-top:1px solid var(--line)}.step:first-child{border-top:0}}
+  table.costs{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin:26px 0;font-size:1.02rem}
+  table.costs th,table.costs td{padding:15px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  table.costs th{font-family:var(--font-cond);text-transform:uppercase;letter-spacing:.06em;font-size:1.1rem;background:var(--paper-2)}
+  table.costs td{color:var(--text-soft)}
+  table.costs td:first-child{color:var(--text);font-weight:600}
+  table.costs tr:last-child td{border-bottom:0}
+  @media (max-width:640px){table.costs th,table.costs td{padding:12px 13px;font-size:.95rem}}
+  .note{font-size:.95rem;color:var(--text-soft);border:1px dashed var(--brass-deep);border-radius:12px;padding:16px 18px;margin:26px 0;background:var(--paper-2)}
+  .check-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0}
+  .check-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px}
+  .check-card h3{font-size:1.4rem;margin-bottom:12px}
+  .check-card ul{margin:0}
+  @media (max-width:760px){.check-grid{grid-template-columns:1fr}}
+  .cta-band{background:var(--ink);color:var(--on-dark);border-radius:18px;padding:clamp(30px,5vw,50px);display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+  .cta-band h2{color:#fff;font-size:clamp(1.9rem,4.4vw,3rem)}
+  .cta-band p{color:var(--on-dark-soft);font-size:1.08rem;margin:12px 0 0;max-width:52ch}
+  .cta-band .actions{display:grid;gap:12px}
+  @media (max-width:760px){.cta-band{grid-template-columns:1fr}}
+  .guide-links{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:26px}
+  .guide-links a{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;text-decoration:none;display:block}
+  .guide-links a:hover{border-color:var(--brass)}
+  .guide-links b{font-family:var(--font-cond);text-transform:uppercase;font-size:1.35rem;display:block;line-height:1.1}
+  .guide-links span{color:var(--text-soft);font-size:.99rem;display:block;margin-top:6px}
+  @media (max-width:640px){.guide-links{grid-template-columns:1fr}}
+  footer.site{background:#090c0e;color:var(--on-dark-soft);padding:44px 0 34px}
+  footer.site .fwrap{display:flex;flex-wrap:wrap;gap:22px;justify-content:space-between;align-items:flex-start}
+  footer.site .wm-name{font-family:var(--font-cond);font-weight:700;font-size:1.5rem;color:#fff;letter-spacing:.06em}
+  footer.site .wm-name b{color:var(--brass)}
+  footer.site nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+  footer.site nav a{color:var(--on-dark-soft);text-decoration:none;font-weight:600;padding:8px 2px;min-height:2.4rem;display:inline-flex;align-items:center}
+  footer.site nav a:hover{color:var(--brass)}
+  footer.site .fine{border-top:1px solid var(--line-dark);margin-top:28px;padding-top:18px;font-size:.9rem;display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:space-between}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="bar">
+    <a class="wordmark" href="/" aria-label="PMD Development — home">
+      <span class="wm-name">PMD <b>DEVELOPMENT</b></span>
+      <span class="wm-sub">Turnkey Hotel Renovation</span>
+    </a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav class="main" id="mainNav" aria-label="Main">
+      <a href="/#services">Services</a>
+      <a href="/#scope">Scope</a>
+      <a href="/#process">Process</a>
+      <a href="/#work">Work</a>
+      <a href="/pip-execution-guide.html">PIP Guide</a>
+      <a href="/#contact" class="btn btn-brass btn-sm">Start a Project</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="page-hero" style="padding-top:clamp(130px,17vh,170px)">
+    <div class="wrap narrow">
+      <span class="eyebrow">PMD Development · PIP Guide</span>
+      <h1>The hotel PIP <span class="thin">execution guide.</span></h1>
+      <p class="lede">A Property Improvement Plan is a deadline with a flag attached. Here is how PMD Development — <strong>full GC, Marriott approved</strong> — runs a PIP inside an operating hotel, from first walk to final brand inspection.</p>
+    </div>
+  </section>
+<section><div class="wrap narrow prose">
+  <div class="callout">
+    <div class="big">92% — Residence Inn remodel inspection</div>
+    <p>Marriott inspected a Residence Inn remodel built by PMD Development and awarded a <strong>92% rating score — the highest rating in the 14 years the owner had owned the hotel</strong>, per Larry Wolf, Director of Hotel Operations, B&amp;T Hospitality Management (June 2023). That is what a PIP executed properly looks like at inspection. PMD is a <strong>full GC, Marriott approved</strong>, with 30+ years and hundreds of projects behind it.</p>
+  </div>
+
+  <h2>What a PIP actually is</h2>
+  <p>A Property Improvement Plan is the brand's contract with the owner: a defined list of upgrades — guest rooms, bathrooms, corridors, lobby, breakfast area, signage, systems — that must be completed by a fixed deadline to keep the flag. Miss the deadline or fail the inspection and the consequences run from cure periods and liquidated damages to losing the brand entirely.</p>
+  <p>The PIP document itself is only the starting point. The real work is translating it into a buildable scope, a budget that holds, a sequence that keeps the hotel selling rooms, and a finished product that passes the brand inspector the first time. That translation is where PIPs succeed or fail — and it is the work PMD does under one roof: scoping, budgeting, design coordination, construction, FF&amp;E and install.</p>
+
+  <h2>How PMD runs a PIP</h2>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><h3>Scope the PIP</h3><p>Walk the property with the PIP in hand, room by room. Document existing conditions and separate what the brand requires from what the property merely wants.</p></div>
+    <div class="step"><div class="n">2</div><h3>Budget &amp; phase</h3><p>Line-item budget against the PIP, plus a phased schedule built around occupancy and the brand deadline — with float where inspections sit.</p></div>
+    <div class="step"><div class="n">3</div><h3>Model room &amp; approvals</h3><p>Build a model room, lock finishes and FF&amp;E, and get brand approvals in writing before production orders go out.</p></div>
+    <div class="step"><div class="n">4</div><h3>Phased build</h3><p>Crews roll floor to floor and wing to wing. Rooms come back rent-ready in blocks the front desk can sell.</p></div>
+    <div class="step"><div class="n">5</div><h3>Punch &amp; inspection</h3><p>Joint punch walk, corrections closed, then brand inspection support through final sign-off and handover.</p></div>
+  </div>
+
+  <h2>Phasing: the hotel keeps selling</h2>
+  <p>Every week a room is out of order is revenue that never comes back, so the phase plan is a financial document as much as a construction one. PMD sequences work floor by floor or stack by stack, keeps a clean separation between guest areas and work areas, and returns rooms in finished blocks — cleaned, furnished, art hung, keys coded — rather than dribbling them back one at a time.</p>
+  <ul>
+    <li><strong>Out-of-order rooms are capped</strong> to a number agreed with ownership and the front desk before work starts.</li>
+    <li><strong>Noise windows are respected</strong> — loud work is scheduled against occupancy patterns, not the crew's convenience.</li>
+    <li><strong>Public spaces go last or at night</strong>, so check-in never happens in a construction zone.</li>
+    <li><strong>The schedule protects the brand deadline</strong> with inspection float built in, not borrowed at the end.</li>
+  </ul>
+
+  <h2>Brand inspections, without surprises</h2>
+  <p>Inspectors fail PIPs on details that were knowable months earlier: a finish that was never approved, a casegood dimension that doesn't match the prototype, signage that misses the standard. PMD prices and builds against the brand's requirements from day one — submittals and finish samples go through approval before anything is ordered in quantity, and the model room becomes the physical standard every production room is checked against.</p>
+  <p>When the inspector walks, the punch list should already be short. PMD walks the property with ownership first, closes corrections, and stays through the brand inspection and final paperwork.</p>
+
+  <h2>FF&amp;E: where PIP schedules go to die</h2>
+  <p>Casegoods, soft seating, lighting and window treatments carry the longest lead times on the job, and a single late truck can idle a finished floor. PMD orders, tracks, receives and installs FF&amp;E with the same team that built the rooms — one schedule, one accountable party, no finger-pointing between a GC and a separate FF&amp;E vendor. Our <a href="/ffe-staging-checklist.html">FF&amp;E staging checklist</a> shows how that discipline works in practice.</p>
+
+  <h2>Punch and handover</h2>
+  <p>Turnover is a process, not a day. Each block of rooms gets a joint punch walk with ownership or the management company, a written correction list, and a re-walk to close it. Rooms hand back rent-ready — deep-cleaned, stocked, systems tested, keys coded — and the final package includes warranties, manuals and as-built documentation for the property's files.</p>
+
+  <h2>What owners should ask any PIP contractor</h2>
+  <ol>
+    <li>Are you a full GC, and are you approved by our brand?</li>
+    <li>Who orders and tracks the FF&amp;E — you, or a third party I have to manage?</li>
+    <li>How many rooms will be out of order at once, and who sets that number?</li>
+    <li>What does your last brand inspection score look like?</li>
+    <li>Is the budget line-item against the PIP, and what happens when scope changes?</li>
+  </ol>
+  <p>PMD's answers: full GC, Marriott approved; FF&amp;E handled end to end in-house; out-of-order caps agreed up front; a 92% Residence Inn remodel inspection — the highest in that owner's 14 years; and straight numbers, with changes priced before they're built.</p>
+</div></section>
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>Have a PIP or renovation coming due?</h2>
+        <p>One conversation gets you an honest scope, a phased schedule built around your occupancy, and a number that holds. PMD Development — full GC, Marriott approved, 30+ years and hundreds of projects.</p>
+      </div>
+      <div class="actions">
+        <a class="btn btn-brass" href="tel:+14809803568">Call (480) 980-3568</a>
+        <a class="btn btn-ghost" href="/#contact">Start a Project</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section style="padding-top:0"><div class="wrap narrow">
+  <div class="rule"></div>
+  <h2 style="font-size:clamp(1.9rem,4.2vw,2.8rem)">More from PMD</h2>
+  <div class="guide-links"><a href="/live-hotel-renovation.html"><b>Live-Hotel Phased Renovation</b><span>Renovating an occupied property: guest-impact control, night work and floor-by-floor sequencing.</span></a><a href="/ffe-staging-checklist.html"><b>FF&E Staging Checklist</b><span>Receiving, warehousing, room-by-room install and punch — the checklist that keeps furnishings on schedule.</span></a><a href="/hotel-build-cost-guide.html"><b>Hotel Renovation Cost Guide</b><span>Honest per-key planning ranges for PIPs and renovations, and what actually drives the number.</span></a></div>
+</div></section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="fwrap">
+      <div>
+        <div class="wm-name">PMD <b>DEVELOPMENT</b></div>
+        <p style="margin:8px 0 0;max-width:42ch">Turnkey hotel renovation, PIPs &amp; new hotel construction. 3317 S Higley Rd, Ste 114-167, Gilbert, AZ 85297 · <a href="tel:+14809803568" style="color:var(--on-dark-soft)">(480) 980-3568</a> · <a href="mailto:pmddev@hotmail.com" style="color:var(--on-dark-soft)">pmddev@hotmail.com</a></p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="/#services">Services</a><a href="/#scope">Scope</a><a href="/#process">Process</a><a href="/#work">Work</a><a href="/pip-execution-guide.html">PIP Execution Guide</a><a href="/live-hotel-renovation.html">Live-Hotel Renovation</a><a href="/ffe-staging-checklist.html">FF&amp;E Checklist</a><a href="/hotel-build-cost-guide.html">Cost Guide</a><a href="/#contact">Start a Project</a>
+      </nav>
+    </div>
+    <div class="fine">
+      <span>© 2026 PMD Development LLC. All rights reserved. · AZ ROC # KB-1 328794</span>
+      <span>Full GC · Marriott Approved · Gilbert, Arizona</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var menuBtn=document.getElementById('menuBtn'), nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open?'true':'false');
+  });
+  nav.addEventListener('click', function(e){ if(e.target.tagName==='A'){ nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false'); } });
+})();
+</script>
+</body>
+</html>
